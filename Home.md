@@ -7,4 +7,4 @@ The Anti-Gravity mod adds equipment that makes gravity have no effect on you.
 
 The following is a message from 'the scientists:'
 
-Hello, and thank you for volunteering to be a test subject for out Anti-Gravity equipment. Before you begin, you may want to read the instruction manuals for the pieces of equipment.
+Hello, and thank you for volunteering to be a test subject for out Anti-Gravity equipment. Before you begin, you may want to read the instruction manuals for the pieces of equipment. Links to the manuals are on the right.
