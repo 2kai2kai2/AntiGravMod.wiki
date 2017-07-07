@@ -6,7 +6,7 @@ When the first prototype of the Anti-Gravity Device was created, we learned the 
 
 Okay, I can't believe this is so easy to make, but here it is:
 
-![](http://i.imgur.com/KESSnMpt.png)
+![](http://i.imgur.com/JAEsX7jt.png)
 
 ### Instruction Manual:
 
