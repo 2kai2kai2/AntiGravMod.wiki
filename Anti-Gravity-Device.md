@@ -5,7 +5,7 @@ With the discovery of gravity waves, the ability to create a device that caused 
 ### Construction Instructions:
 Oddly enough, this can be done with nine pieces on an ordinary crafting table. I'm not sure how they managed to make the construction possible without any specialized equipment, but here it goes.
 
-![](http://i.imgur.com/Uy5XTxJt.png)
+![](http://i.imgur.com/uLE2ggKt.png)
 
 ### Instruction Manual:
 Okay, there's an entire book on this thing for some reason, but I'm just going to give the simple version. Just press the big blue button to toggle gravity on or off.
