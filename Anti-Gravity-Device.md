@@ -9,3 +9,10 @@ Oddly enough, this can be done with nine pieces on an ordinary crafting table. I
 
 ### Instruction Manual:
 Okay, there's an entire book on this thing for some reason, but I'm just going to give the simple version. Just press the big blue button to toggle gravity on or off.
+
+
+### History:
+
+
+* v.1.0.1: Crafting recipe added.
+* v.1.0.0: Added.
