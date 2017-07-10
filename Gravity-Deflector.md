@@ -11,3 +11,8 @@ Somehow, they got all the things that fall into a tiny machine:
 ### Instruction Manual:
 
 It can't really do much on its own, but if you craft it into another device, you can do amazing things.
+
+
+### History:
+
+* v.1.0.2: Added. Crafting recipe added.
