@@ -11,3 +11,10 @@ Okay, I can't believe this is so easy to make, but here it is:
 ### Instruction Manual:
 
 The simple version is that you point in the direction you want to go, then press the button. While sneaking, it will automatically slow down. Also, it automatically stops you from dying if you're about to hit the ground.
+
+
+### History:
+
+* v.1.0.3: Boost mathematics updated.
+* v.1.0.1: Crafting recipe added.
+* v.1.0.0: Added.
