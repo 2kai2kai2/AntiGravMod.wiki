@@ -11,3 +11,8 @@ If you've made a sword before, this is probably familiar.
 ### Instruction Manual:
 
 Just hit something with it. Mobs and players that are hit with it will lose gravity for 1 second, until gravity reasserts itself.
+
+
+### History:
+
+* v.1.0.4: Added. Crafting recipe added.
