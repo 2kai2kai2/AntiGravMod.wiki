@@ -2,6 +2,7 @@
 
 _Screw Gravity._
   
+https://minecraft.curseforge.com/projects/anti-gravity
   
 The Anti-Gravity mod adds equipment that makes gravity have no effect on you.
 
